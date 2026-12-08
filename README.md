@@ -14,8 +14,8 @@ Existing launchers like Pegasus Frontend and ES-DE are cool, but I've found them
 ## Why not use Vanilla SteamOS Gamescope as is?
 Vanilla SteamOS Gamescope is nice, but I wish that it could feel *more* at home, which Decky Loader was succeeding in before 3.3.0 :(
 
-# Possible Tech Stack?
-C++, QT, systemd service. Though, its been a hot moment since I've done C++, and I've never used QT or messed with systemd services much.
+# Planned Tech Stack (Mostly for my own reference)
+C++20, Qt 6.12.1, CMake, systemd service. Though, its been a hot moment since I've done C++, and I've never used QT or messed with systemd services much.
 
 # Contributions
 ATM not accepted. Most AI contributions will likely be rejected, mostly for future maintenance concerns.
